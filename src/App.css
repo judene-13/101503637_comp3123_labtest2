@@ -1,10 +1,70 @@
-import Weather from "./Weather.jsx"
+.app{
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: rgba(255,255,255,0.15);
+  backdrop-filter: blur (15px);
+  border:1px solid rgba(255,255,255,0.4)
+  border-radius 25px;
+  text-align: center;
+  backdrop-filter:blur(15px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
 
-export default function App(){
-  return(
-    <section>
-    <h1>weather app</h1>
-    <Weather city="Etobicoke"/>
-    </section>
-  )
+input{
+  width:60%;
+  padding: 12px;
+  border:1px solid white;
+  background-color: rgba(255,255,255,0.2);
+  color:white;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 16px;
+}
+button{
+  padding:12px 18px;
+  margin-left:10px;
+  border:none;
+  border-radius: 10px;
+  background-color: rgba(0,0,0,0.2);
+color:white;
+cursor:pointer;
+}
+button:hover{
+  background-color: rgba(0,0,0,0.4);
+}
+.weather{
+  margin-top:25px;
+}
+
+.weather img{
+  width:130px;
+}
+.temperature{
+  font-size:60px;
+  margin:0;
+}
+
+.details{
+  background-color: rgba(0,0,0,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  margin: top 25px;
+}
+
+.details p{
+  display: flex;
+  justify-content: space-between;
+  text-transform: uppercase;
+  font-weight:bold;
+  margin:15px 0;
+}
+
+.details span{
+  font-weight: normal;
+  text-transform: none;
+}
+
+footer{
+  margin: top 25px;
+  font-size: 12px;
 }
